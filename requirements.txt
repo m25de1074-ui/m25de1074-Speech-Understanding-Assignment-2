@@ -1,0 +1,38 @@
+# Speech Understanding PA-2 — Python Dependencies
+# Install with: pip install -r requirements.txt
+#
+# Core (always required)
+torch>=2.1.0
+torchaudio>=2.1.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# ASR / Whisper
+openai-whisper>=20231117
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.1
+
+# NLP / G2P
+pronouncing>=0.2.0        # CMU Pronouncing Dict for English G2P
+langid>=1.1.6             # Language identification bootstrap
+
+# Speaker embeddings (optional — fallback to custom TDNN if absent)
+# resemblyzer>=0.1.3      # d-vector (install separately if needed)
+# speechbrain>=0.5.16     # x-vector (large download)
+
+# TTS (optional — fallback synthesiser used if absent)
+# TTS>=0.22.0             # Coqui YourTTS
+# transformers>=4.35.0    # Meta MMS via HuggingFace
+
+# Machine Translation (optional)
+# transformers>=4.35.0    # Helsinki-NLP MT models
+
+# Reporting
+matplotlib>=3.7.0
+seaborn>=0.12.0
+reportlab>=4.0.0          # PDF report generation
+
+# Dev / testing
+pytest>=7.4.0
