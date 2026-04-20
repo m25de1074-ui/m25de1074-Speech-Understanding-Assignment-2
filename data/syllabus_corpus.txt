@@ -1,0 +1,97 @@
+Speech Understanding and Processing - Course Syllabus Corpus
+
+Unit 1: Introduction to Speech Processing
+Speech processing is the study of acoustic signals produced by human vocal tracts.
+The fundamental frequency of voiced speech corresponds to the vibration rate of the vocal folds.
+Acoustic phonetics studies the physical properties of speech sounds including formants and spectral features.
+The source filter model separates the glottal excitation source from the vocal tract filter.
+Cepstral analysis is performed by taking the inverse Fourier transform of the log magnitude spectrum.
+The cepstrum separates the spectral envelope from the fine spectral structure of speech.
+Mel frequency cepstral coefficients are derived from a filterbank on the mel scale.
+The mel scale approximates human auditory perception of pitch and frequency.
+Short time Fourier analysis is used to examine the time varying spectral characteristics of speech.
+The spectrogram is a time frequency representation showing energy distribution across frequency bands.
+Pitch period estimation uses autocorrelation or cepstral methods to find the fundamental frequency.
+Voiced speech segments have periodic excitation while unvoiced segments use noise-like excitation.
+
+Unit 2: Statistical Models of Speech
+Hidden Markov Models are generative probabilistic models widely used in speech recognition.
+The Baum Welch algorithm performs expectation maximization for HMM parameter estimation.
+Viterbi decoding finds the most probable state sequence through dynamic programming.
+Gaussian mixture models represent the observation probability distributions in HMMs.
+Acoustic features such as MFCC delta and delta delta coefficients are used as observations.
+The forward backward algorithm computes state occupation probabilities efficiently.
+N gram language models assign probabilities to word sequences using Markov assumptions.
+Kneser Ney smoothing improves language model probability estimates for unseen n-grams.
+Beam search decoding maintains a pruned set of hypotheses during recognition.
+Constrained decoding incorporates linguistic knowledge to improve recognition accuracy.
+Logit biasing adds scores to token logits based on language model probabilities.
+The stochastic gradient descent algorithm minimizes the loss function iteratively.
+
+Unit 3: Deep Learning for Speech
+Deep neural networks have replaced Gaussian mixture models in modern speech recognition systems.
+Connectionist temporal classification loss enables training without frame level alignment.
+The attention mechanism allows the model to focus on relevant input positions.
+Transformer architecture uses self attention to model long range dependencies.
+Wav2Vec 2.0 is a self supervised model that learns speech representations from raw audio.
+Whisper is a large scale weakly supervised model trained on multilingual speech data.
+Speaker embeddings capture the unique characteristics of individual voices.
+X vectors are obtained from time delay neural networks with statistics pooling layers.
+D vectors are obtained from a generalized end to end speaker verification loss.
+Speaker diarization segments audio into speaker homogeneous regions using embeddings.
+
+Unit 4: Text to Speech Synthesis
+Parametric synthesis uses acoustic models to predict speech parameters from text.
+Neural vocoder converts mel spectrograms to waveforms using generative models.
+VITS is an end to end variational inference model for high quality TTS synthesis.
+YourTTS extends VITS for zero shot multilingual speaker adaptation.
+The HiFi GAN vocoder produces high fidelity waveforms from mel spectrograms.
+Prosody modeling captures rhythm stress and intonation patterns in speech.
+Fundamental frequency contour extraction uses pitch tracking algorithms.
+Dynamic time warping aligns two temporal sequences of different lengths optimally.
+The Sakoe Chiba band constrains the DTW path to prevent degenerate alignments.
+Energy normalization ensures consistent loudness levels across synthesized utterances.
+Voice conversion transforms speech from one speaker to another while preserving content.
+Zero shot cloning synthesizes speech in a new voice from a short reference recording.
+
+Unit 5: Multilingual and Low Resource Speech
+Code switching refers to alternating between two languages within an utterance.
+Hinglish is the code switched mixture of Hindi and English common in Indian discourse.
+Language identification classifies the language of speech segments at frame level.
+Frame level language identification operates on short overlapping windows of features.
+The F1 score measures the harmonic mean of precision and recall for classification.
+Low resource languages lack sufficient data for training robust speech models.
+Transfer learning adapts models trained on high resource languages to low resource settings.
+Maithili is an Indo-Aryan language spoken primarily in the Mithila region of Bihar and Nepal.
+The International Phonetic Alphabet provides a standardized notation for speech sounds.
+Grapheme to phoneme conversion maps written characters to their phonetic representations.
+Transliteration converts text from one script to another while preserving pronunciation.
+The ITRANS scheme provides ASCII romanization for Devanagari script.
+
+Unit 6: Robust Speech Processing
+Noise robustness is essential for speech systems deployed in real world environments.
+Spectral subtraction removes additive noise by estimating and subtracting the noise spectrum.
+DeepFilterNet uses deep learning to suppress noise and reverberation in speech signals.
+Beamforming combines signals from microphone arrays to enhance speech quality.
+Room impulse response characterizes the acoustic properties of a recording environment.
+Dereverberation removes reflections from surfaces to improve speech intelligibility.
+Signal to noise ratio measures the power ratio between the speech signal and background noise.
+The equal error rate is the operating point where false acceptance and false rejection are equal.
+Anti spoofing countermeasures distinguish between genuine and synthetic speech samples.
+Linear frequency cepstral coefficients use a linear frequency scale for feature extraction.
+Constant Q cepstral coefficients use a logarithmic frequency scale with constant Q factor.
+Adversarial perturbations are small carefully crafted input modifications that fool classifiers.
+The fast gradient sign method computes adversarial examples using the sign of the gradient.
+Imperceptible perturbations maintain high signal to noise ratio while causing misclassification.
+
+Unit 7: Evaluation and Metrics
+Word error rate measures the edit distance between hypothesis and reference transcripts.
+Character error rate computes edit distance at the character level for morphologically rich languages.
+Mel cepstral distortion quantifies the spectral difference between reference and synthesized speech.
+The mean opinion score provides a subjective measure of perceived speech quality.
+Speaker verification computes equal error rate on a detection error tradeoff curve.
+Perplexity measures the uncertainty of a language model on a held out test set.
+Confusion matrices visualize classification errors across different language classes.
+Ablation studies systematically remove components to measure their individual contributions.
+Cross validation provides unbiased performance estimates by rotating train and test splits.
+Bootstrap resampling estimates confidence intervals for evaluation metrics.
