@@ -1,0 +1,890 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.01,
+    "lang": "English",
+    "confidence": 0.446
+  },
+  {
+    "start": 0.01,
+    "end": 0.06,
+    "lang": "Hindi",
+    "confidence": 0.4186
+  },
+  {
+    "start": 0.06,
+    "end": 0.1,
+    "lang": "English",
+    "confidence": 0.3795
+  },
+  {
+    "start": 0.1,
+    "end": 0.15,
+    "lang": "Hindi",
+    "confidence": 0.3994
+  },
+  {
+    "start": 0.15,
+    "end": 0.19,
+    "lang": "English",
+    "confidence": 0.4316
+  },
+  {
+    "start": 0.19,
+    "end": 0.23,
+    "lang": "Hindi",
+    "confidence": 0.4192
+  },
+  {
+    "start": 0.23,
+    "end": 0.26,
+    "lang": "English",
+    "confidence": 0.4281
+  },
+  {
+    "start": 0.26,
+    "end": 0.27,
+    "lang": "Hindi",
+    "confidence": 0.4234
+  },
+  {
+    "start": 0.27,
+    "end": 0.28,
+    "lang": "English",
+    "confidence": 0.4246
+  },
+  {
+    "start": 0.28,
+    "end": 0.3,
+    "lang": "Hindi",
+    "confidence": 0.4212
+  },
+  {
+    "start": 0.3,
+    "end": 0.33,
+    "lang": "English",
+    "confidence": 0.4249
+  },
+  {
+    "start": 0.33,
+    "end": 0.77,
+    "lang": "Hindi",
+    "confidence": 0.416
+  },
+  {
+    "start": 0.77,
+    "end": 0.79,
+    "lang": "English",
+    "confidence": 0.378
+  },
+  {
+    "start": 0.79,
+    "end": 0.84,
+    "lang": "Hindi",
+    "confidence": 0.3693
+  },
+  {
+    "start": 0.84,
+    "end": 0.9,
+    "lang": "English",
+    "confidence": 0.3968
+  },
+  {
+    "start": 0.9,
+    "end": 0.91,
+    "lang": "Hindi",
+    "confidence": 0.3884
+  },
+  {
+    "start": 0.91,
+    "end": 1.03,
+    "lang": "English",
+    "confidence": 0.4078
+  },
+  {
+    "start": 1.03,
+    "end": 1.05,
+    "lang": "Hindi",
+    "confidence": 0.4205
+  },
+  {
+    "start": 1.05,
+    "end": 1.09,
+    "lang": "English",
+    "confidence": 0.3646
+  },
+  {
+    "start": 1.09,
+    "end": 1.1,
+    "lang": "Hindi",
+    "confidence": 0.3751
+  },
+  {
+    "start": 1.1,
+    "end": 1.14,
+    "lang": "English",
+    "confidence": 0.3898
+  },
+  {
+    "start": 1.14,
+    "end": 1.2,
+    "lang": "Hindi",
+    "confidence": 0.4354
+  },
+  {
+    "start": 1.2,
+    "end": 1.21,
+    "lang": "English",
+    "confidence": 0.4217
+  },
+  {
+    "start": 1.21,
+    "end": 1.24,
+    "lang": "Hindi",
+    "confidence": 0.4313
+  },
+  {
+    "start": 1.24,
+    "end": 1.25,
+    "lang": "English",
+    "confidence": 0.4374
+  },
+  {
+    "start": 1.25,
+    "end": 1.3,
+    "lang": "Hindi",
+    "confidence": 0.4299
+  },
+  {
+    "start": 1.3,
+    "end": 1.32,
+    "lang": "English",
+    "confidence": 0.4129
+  },
+  {
+    "start": 1.32,
+    "end": 1.41,
+    "lang": "Hindi",
+    "confidence": 0.4112
+  },
+  {
+    "start": 1.41,
+    "end": 1.44,
+    "lang": "English",
+    "confidence": 0.4514
+  },
+  {
+    "start": 1.44,
+    "end": 1.45,
+    "lang": "Hindi",
+    "confidence": 0.4033
+  },
+  {
+    "start": 1.45,
+    "end": 1.5,
+    "lang": "English",
+    "confidence": 0.371
+  },
+  {
+    "start": 1.5,
+    "end": 1.51,
+    "lang": "Hindi",
+    "confidence": 0.386
+  },
+  {
+    "start": 1.51,
+    "end": 1.55,
+    "lang": "English",
+    "confidence": 0.438
+  },
+  {
+    "start": 1.55,
+    "end": 1.61,
+    "lang": "Hindi",
+    "confidence": 0.4223
+  },
+  {
+    "start": 1.61,
+    "end": 1.62,
+    "lang": "English",
+    "confidence": 0.4243
+  },
+  {
+    "start": 1.62,
+    "end": 1.66,
+    "lang": "Hindi",
+    "confidence": 0.4099
+  },
+  {
+    "start": 1.66,
+    "end": 1.68,
+    "lang": "English",
+    "confidence": 0.4098
+  },
+  {
+    "start": 1.68,
+    "end": 2.21,
+    "lang": "Hindi",
+    "confidence": 0.4153
+  },
+  {
+    "start": 2.21,
+    "end": 2.34,
+    "lang": "English",
+    "confidence": 0.4355
+  },
+  {
+    "start": 2.34,
+    "end": 2.5,
+    "lang": "Hindi",
+    "confidence": 0.4182
+  },
+  {
+    "start": 2.5,
+    "end": 2.58,
+    "lang": "English",
+    "confidence": 0.467
+  },
+  {
+    "start": 2.58,
+    "end": 2.64,
+    "lang": "Hindi",
+    "confidence": 0.3979
+  },
+  {
+    "start": 2.64,
+    "end": 2.66,
+    "lang": "English",
+    "confidence": 0.3907
+  },
+  {
+    "start": 2.66,
+    "end": 2.67,
+    "lang": "Hindi",
+    "confidence": 0.4044
+  },
+  {
+    "start": 2.67,
+    "end": 2.68,
+    "lang": "English",
+    "confidence": 0.4019
+  },
+  {
+    "start": 2.68,
+    "end": 2.8,
+    "lang": "Hindi",
+    "confidence": 0.4153
+  },
+  {
+    "start": 2.8,
+    "end": 2.95,
+    "lang": "English",
+    "confidence": 0.3871
+  },
+  {
+    "start": 2.95,
+    "end": 2.96,
+    "lang": "Hindi",
+    "confidence": 0.382
+  },
+  {
+    "start": 2.96,
+    "end": 3.0,
+    "lang": "English",
+    "confidence": 0.3507
+  },
+  {
+    "start": 3.0,
+    "end": 3.24,
+    "lang": "Hindi",
+    "confidence": 0.4047
+  },
+  {
+    "start": 3.24,
+    "end": 3.26,
+    "lang": "English",
+    "confidence": 0.3725
+  },
+  {
+    "start": 3.26,
+    "end": 3.33,
+    "lang": "Hindi",
+    "confidence": 0.3688
+  },
+  {
+    "start": 3.33,
+    "end": 3.34,
+    "lang": "English",
+    "confidence": 0.3924
+  },
+  {
+    "start": 3.34,
+    "end": 3.44,
+    "lang": "Hindi",
+    "confidence": 0.4259
+  },
+  {
+    "start": 3.44,
+    "end": 3.55,
+    "lang": "English",
+    "confidence": 0.4194
+  },
+  {
+    "start": 3.55,
+    "end": 3.64,
+    "lang": "Hindi",
+    "confidence": 0.3717
+  },
+  {
+    "start": 3.64,
+    "end": 3.65,
+    "lang": "English",
+    "confidence": 0.3973
+  },
+  {
+    "start": 3.65,
+    "end": 3.67,
+    "lang": "Hindi",
+    "confidence": 0.4163
+  },
+  {
+    "start": 3.67,
+    "end": 3.77,
+    "lang": "English",
+    "confidence": 0.4429
+  },
+  {
+    "start": 3.77,
+    "end": 3.79,
+    "lang": "Hindi",
+    "confidence": 0.4231
+  },
+  {
+    "start": 3.79,
+    "end": 3.8,
+    "lang": "English",
+    "confidence": 0.4066
+  },
+  {
+    "start": 3.8,
+    "end": 3.96,
+    "lang": "Hindi",
+    "confidence": 0.3954
+  },
+  {
+    "start": 3.96,
+    "end": 3.98,
+    "lang": "English",
+    "confidence": 0.4124
+  },
+  {
+    "start": 3.98,
+    "end": 3.99,
+    "lang": "Hindi",
+    "confidence": 0.4136
+  },
+  {
+    "start": 3.99,
+    "end": 4.05,
+    "lang": "English",
+    "confidence": 0.3672
+  },
+  {
+    "start": 4.05,
+    "end": 4.07,
+    "lang": "Hindi",
+    "confidence": 0.3522
+  },
+  {
+    "start": 4.07,
+    "end": 4.15,
+    "lang": "English",
+    "confidence": 0.3996
+  },
+  {
+    "start": 4.15,
+    "end": 4.16,
+    "lang": "Hindi",
+    "confidence": 0.4225
+  },
+  {
+    "start": 4.16,
+    "end": 4.17,
+    "lang": "English",
+    "confidence": 0.4422
+  },
+  {
+    "start": 4.17,
+    "end": 4.19,
+    "lang": "Hindi",
+    "confidence": 0.4542
+  },
+  {
+    "start": 4.19,
+    "end": 4.33,
+    "lang": "English",
+    "confidence": 0.4156
+  },
+  {
+    "start": 4.33,
+    "end": 4.39,
+    "lang": "Hindi",
+    "confidence": 0.4098
+  },
+  {
+    "start": 4.39,
+    "end": 4.46,
+    "lang": "English",
+    "confidence": 0.3982
+  },
+  {
+    "start": 4.46,
+    "end": 4.62,
+    "lang": "Hindi",
+    "confidence": 0.4144
+  },
+  {
+    "start": 4.62,
+    "end": 4.66,
+    "lang": "English",
+    "confidence": 0.3806
+  },
+  {
+    "start": 4.66,
+    "end": 4.7,
+    "lang": "Hindi",
+    "confidence": 0.3642
+  },
+  {
+    "start": 4.7,
+    "end": 4.78,
+    "lang": "English",
+    "confidence": 0.3816
+  },
+  {
+    "start": 4.78,
+    "end": 6.11,
+    "lang": "Hindi",
+    "confidence": 0.4164
+  },
+  {
+    "start": 6.11,
+    "end": 6.19,
+    "lang": "English",
+    "confidence": 0.4247
+  },
+  {
+    "start": 6.19,
+    "end": 6.25,
+    "lang": "Hindi",
+    "confidence": 0.4101
+  },
+  {
+    "start": 6.25,
+    "end": 6.78,
+    "lang": "English",
+    "confidence": 0.4057
+  },
+  {
+    "start": 6.78,
+    "end": 6.87,
+    "lang": "Hindi",
+    "confidence": 0.3971
+  },
+  {
+    "start": 6.87,
+    "end": 6.96,
+    "lang": "English",
+    "confidence": 0.4617
+  },
+  {
+    "start": 6.96,
+    "end": 6.99,
+    "lang": "Hindi",
+    "confidence": 0.4037
+  },
+  {
+    "start": 6.99,
+    "end": 7.02,
+    "lang": "English",
+    "confidence": 0.4294
+  },
+  {
+    "start": 7.02,
+    "end": 7.06,
+    "lang": "Hindi",
+    "confidence": 0.3737
+  },
+  {
+    "start": 7.06,
+    "end": 7.08,
+    "lang": "English",
+    "confidence": 0.3619
+  },
+  {
+    "start": 7.08,
+    "end": 7.12,
+    "lang": "Hindi",
+    "confidence": 0.3791
+  },
+  {
+    "start": 7.12,
+    "end": 7.15,
+    "lang": "English",
+    "confidence": 0.4322
+  },
+  {
+    "start": 7.15,
+    "end": 10.83,
+    "lang": "Hindi",
+    "confidence": 0.4161
+  },
+  {
+    "start": 10.83,
+    "end": 10.95,
+    "lang": "English",
+    "confidence": 0.4469
+  },
+  {
+    "start": 10.95,
+    "end": 10.96,
+    "lang": "Hindi",
+    "confidence": 0.4394
+  },
+  {
+    "start": 10.96,
+    "end": 10.99,
+    "lang": "English",
+    "confidence": 0.4709
+  },
+  {
+    "start": 10.99,
+    "end": 11.0,
+    "lang": "Hindi",
+    "confidence": 0.4964
+  },
+  {
+    "start": 11.0,
+    "end": 11.1,
+    "lang": "English",
+    "confidence": 0.4469
+  },
+  {
+    "start": 11.1,
+    "end": 11.24,
+    "lang": "Hindi",
+    "confidence": 0.426
+  },
+  {
+    "start": 11.24,
+    "end": 11.26,
+    "lang": "English",
+    "confidence": 0.3447
+  },
+  {
+    "start": 11.26,
+    "end": 11.37,
+    "lang": "Hindi",
+    "confidence": 0.3537
+  },
+  {
+    "start": 11.37,
+    "end": 11.42,
+    "lang": "English",
+    "confidence": 0.4209
+  },
+  {
+    "start": 11.42,
+    "end": 11.45,
+    "lang": "Hindi",
+    "confidence": 0.4131
+  },
+  {
+    "start": 11.45,
+    "end": 11.46,
+    "lang": "English",
+    "confidence": 0.392
+  },
+  {
+    "start": 11.46,
+    "end": 11.6,
+    "lang": "Hindi",
+    "confidence": 0.4102
+  },
+  {
+    "start": 11.6,
+    "end": 11.63,
+    "lang": "English",
+    "confidence": 0.4475
+  },
+  {
+    "start": 11.63,
+    "end": 19.98,
+    "lang": "Hindi",
+    "confidence": 0.4161
+  },
+  {
+    "start": 19.98,
+    "end": 20.13,
+    "lang": "English",
+    "confidence": 0.4581
+  },
+  {
+    "start": 20.13,
+    "end": 20.2,
+    "lang": "Hindi",
+    "confidence": 0.4173
+  },
+  {
+    "start": 20.2,
+    "end": 20.35,
+    "lang": "English",
+    "confidence": 0.4508
+  },
+  {
+    "start": 20.35,
+    "end": 20.4,
+    "lang": "Hindi",
+    "confidence": 0.4093
+  },
+  {
+    "start": 20.4,
+    "end": 20.58,
+    "lang": "English",
+    "confidence": 0.4621
+  },
+  {
+    "start": 20.58,
+    "end": 22.84,
+    "lang": "Hindi",
+    "confidence": 0.4161
+  },
+  {
+    "start": 22.84,
+    "end": 22.93,
+    "lang": "English",
+    "confidence": 0.4432
+  },
+  {
+    "start": 22.93,
+    "end": 22.94,
+    "lang": "Hindi",
+    "confidence": 0.3999
+  },
+  {
+    "start": 22.94,
+    "end": 23.07,
+    "lang": "English",
+    "confidence": 0.4232
+  },
+  {
+    "start": 23.07,
+    "end": 23.13,
+    "lang": "Hindi",
+    "confidence": 0.4192
+  },
+  {
+    "start": 23.13,
+    "end": 23.26,
+    "lang": "English",
+    "confidence": 0.4237
+  },
+  {
+    "start": 23.26,
+    "end": 23.34,
+    "lang": "Hindi",
+    "confidence": 0.4008
+  },
+  {
+    "start": 23.34,
+    "end": 23.36,
+    "lang": "English",
+    "confidence": 0.3751
+  },
+  {
+    "start": 23.36,
+    "end": 23.41,
+    "lang": "Hindi",
+    "confidence": 0.4102
+  },
+  {
+    "start": 23.41,
+    "end": 23.43,
+    "lang": "English",
+    "confidence": 0.3782
+  },
+  {
+    "start": 23.43,
+    "end": 23.46,
+    "lang": "Hindi",
+    "confidence": 0.4007
+  },
+  {
+    "start": 23.46,
+    "end": 23.64,
+    "lang": "English",
+    "confidence": 0.4264
+  },
+  {
+    "start": 23.64,
+    "end": 23.65,
+    "lang": "Hindi",
+    "confidence": 0.4255
+  },
+  {
+    "start": 23.65,
+    "end": 23.67,
+    "lang": "English",
+    "confidence": 0.4376
+  },
+  {
+    "start": 23.67,
+    "end": 25.52,
+    "lang": "Hindi",
+    "confidence": 0.4165
+  },
+  {
+    "start": 25.52,
+    "end": 25.53,
+    "lang": "English",
+    "confidence": 0.4264
+  },
+  {
+    "start": 25.53,
+    "end": 25.65,
+    "lang": "Hindi",
+    "confidence": 0.4189
+  },
+  {
+    "start": 25.65,
+    "end": 25.67,
+    "lang": "English",
+    "confidence": 0.4261
+  },
+  {
+    "start": 25.67,
+    "end": 26.06,
+    "lang": "Hindi",
+    "confidence": 0.4167
+  },
+  {
+    "start": 26.06,
+    "end": 26.08,
+    "lang": "English",
+    "confidence": 0.4267
+  },
+  {
+    "start": 26.08,
+    "end": 27.13,
+    "lang": "Hindi",
+    "confidence": 0.4162
+  },
+  {
+    "start": 27.13,
+    "end": 27.22,
+    "lang": "English",
+    "confidence": 0.4708
+  },
+  {
+    "start": 27.22,
+    "end": 27.27,
+    "lang": "Hindi",
+    "confidence": 0.4207
+  },
+  {
+    "start": 27.27,
+    "end": 27.38,
+    "lang": "English",
+    "confidence": 0.4382
+  },
+  {
+    "start": 27.38,
+    "end": 27.42,
+    "lang": "Hindi",
+    "confidence": 0.3803
+  },
+  {
+    "start": 27.42,
+    "end": 27.48,
+    "lang": "English",
+    "confidence": 0.4189
+  },
+  {
+    "start": 27.48,
+    "end": 27.53,
+    "lang": "Hindi",
+    "confidence": 0.4064
+  },
+  {
+    "start": 27.53,
+    "end": 27.63,
+    "lang": "English",
+    "confidence": 0.4317
+  },
+  {
+    "start": 27.63,
+    "end": 27.69,
+    "lang": "Hindi",
+    "confidence": 0.4411
+  },
+  {
+    "start": 27.69,
+    "end": 28.21,
+    "lang": "English",
+    "confidence": 0.4403
+  },
+  {
+    "start": 28.21,
+    "end": 28.23,
+    "lang": "Hindi",
+    "confidence": 0.4252
+  },
+  {
+    "start": 28.23,
+    "end": 28.26,
+    "lang": "English",
+    "confidence": 0.4232
+  },
+  {
+    "start": 28.26,
+    "end": 28.3,
+    "lang": "Hindi",
+    "confidence": 0.3789
+  },
+  {
+    "start": 28.3,
+    "end": 28.45,
+    "lang": "English",
+    "confidence": 0.4431
+  },
+  {
+    "start": 28.45,
+    "end": 28.51,
+    "lang": "Hindi",
+    "confidence": 0.4475
+  },
+  {
+    "start": 28.51,
+    "end": 28.6,
+    "lang": "English",
+    "confidence": 0.4533
+  },
+  {
+    "start": 28.6,
+    "end": 28.61,
+    "lang": "Hindi",
+    "confidence": 0.4393
+  },
+  {
+    "start": 28.61,
+    "end": 28.94,
+    "lang": "English",
+    "confidence": 0.4342
+  },
+  {
+    "start": 28.94,
+    "end": 30.01,
+    "lang": "Hindi",
+    "confidence": 0.4161
+  }
+]
