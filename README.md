@@ -78,6 +78,10 @@ PA2/
 unzip RollNo_PA2.zip
 cd PA2
 ```
+```
+download the input files from  below folder and copy into data foilder for referance inputs
+https://drive.google.com/drive/folders/1jWPZq5ZGEn3oYkZ4PfkVO61KU6YYse6T?usp=sharing
+```
 
 ### Step 2 — Create the Environment
 
